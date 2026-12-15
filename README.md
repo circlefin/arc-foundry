@@ -82,10 +82,15 @@ currently the only option on Intel macOS, Windows, and musl-based Linux. You nee
 git clone https://github.com/circlefin/arc-foundry
 cd arc-foundry
 cargo build --release
-cp target/release/{forge,cast,anvil} ~/.local/bin/arc-{forge,cast,anvil}
+mkdir -p ~/.local/bin
+cp target/release/forge ~/.local/bin/arc-forge
+cp target/release/cast  ~/.local/bin/arc-cast
+cp target/release/anvil ~/.local/bin/arc-anvil
 ```
 
 On Windows, building also requires the Visual Studio C++ build tools.
+Use the `.exe` extension for both the source and destination filenames
+(e.g. `forge.exe` and `arc-forge.exe`).
 
 ### Using Arc Foundry alongside upstream Foundry
 
