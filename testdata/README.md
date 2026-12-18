@@ -4,9 +4,12 @@ A test suite that tests different aspects of Foundry.
 
 ### Structure
 
--   [`core`](default/core): Tests for fundamental aspects of Foundry
--   [`logs`](default/logs): Tests for Foundry logging capabilities
--   [`cheats`](default/cheats): Tests for Foundry cheatcodes
--   [`fuzz`](default/fuzz): Tests for the Foundry fuzzer
--   [`trace`](default/trace): Tests for the Foundry tracer
--   [`fork`](default/fork): Tests for Foundry forking capabilities
+-   [`cheats`](default/cheats): Cheatcodes, including log and trace recording
+-   [`core`](default/core): Core test runner behavior
+-   [`fork`](default/fork): Forking
+-   [`fs`](default/fs): File system permissions
+-   [`inline`](default/inline): Inline fuzz and invariant configuration
+-   [`linking`](default/linking): Library linking
+-   [`repros`](default/repros): Regression tests for reported issues
+-   [`spec`](default/spec): EVM compatibility
+-   [`vyper`](default/vyper): Vyper tests
